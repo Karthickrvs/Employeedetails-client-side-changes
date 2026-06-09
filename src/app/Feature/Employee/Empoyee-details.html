@@ -1,0 +1,42 @@
+<table class="table table-bordered">
+
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        <tr *ngFor="let emp of employees">
+
+            <td>{{emp.name}}</td>
+            <td>{{emp.email}}</td>
+            <td>{{emp.department}}</td>
+            <td>{{emp.salary}}</td>
+
+            <td>
+
+                <button class="btn btn-warning me-2" [routerLink]="['/employee/edit', emp.employeeId]">
+
+                    Edit
+
+                </button>
+
+                <button class="btn btn-danger" (click)="deleteEmployee(emp.employeeId)">
+
+                    Delete
+
+                </button>
+
+            </td>
+
+        </tr>
+
+    </tbody>
+
+</table>

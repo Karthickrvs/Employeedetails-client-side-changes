@@ -1,0 +1,55 @@
+<div class="container">
+
+    <h2>Edit Employee</h2>
+
+    <form [formGroup]="employeeForm" (ngSubmit)="updateEmployee()">
+
+        <div class="mb-3">
+
+            <label>Name</label>
+
+            <input class="form-control" formControlName="name">
+
+        </div>
+
+        <div class="mb-3">
+
+            <label>Email</label>
+
+            <input class="form-control" formControlName="email">
+
+        </div>
+
+        <div class="mb-3">
+
+            <label>Department</label>
+
+            <input class="form-control" formControlName="department">
+
+        </div>
+
+        <div class="mb-3">
+
+            <label>Salary</label>
+
+            <input type="number" class="form-control" formControlName="salary">
+
+        </div>
+
+        <div class="mb-3">
+
+            <label>Joining Date</label>
+
+            <input type="date" class="form-control" formControlName="joiningDate">
+
+        </div>
+
+        <button class="btn btn-primary" type="submit">
+
+            Update Employee
+
+        </button>
+
+    </form>
+
+</div>
